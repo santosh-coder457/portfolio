@@ -1,0 +1,215 @@
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    background: #fff;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .logo {
+    font-weight: 800;
+    color: #6C63FF;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.navbar ul li a:hover {
+    color: #6C63FF;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5% 10%;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 500px;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+
+.wave {
+    display: inline-block; /* Needed so transform works */
+    animation: wave-animation 3s infinite;
+    transform-origin: 70% 70%; /* Sets rotation pivot point */
+}
+
+@keyframes wave-animation {
+    0% { transform: rotate(0deg); }
+    20% { transform: rotate(14deg); }
+    40% { transform: rotate(-8deg); }
+    60% { transform: rotate(14deg); }
+    80% { transform: rotate(-4deg); }
+    100% { transform: rotate(0deg); }
+}
+
+
+.tagline {
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.social-icons a {
+    color: #333;
+    font-size: 1.5rem;
+    margin-right: 10px;
+}
+
+.social-icons a img {
+    width: 40px;   /* smaller width */
+    height: 40px;  /* smaller height */
+    margin-right: 8px;
+}
+
+
+.social-icons a:hover {
+    color: #6C63FF;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.primary {
+    background: #6C63FF;
+    color: white;
+}
+
+.secondary {
+    background: transparent;
+    border: 2px solid #6C63FF;
+    color: #6C63FF;
+}
+
+.primary:hover {
+    background: #574bdf;
+}
+
+.secondary:hover {
+    background: #6C63FF;
+    color: white;
+}
+
+/* Hero Image */
+.hero-image img {
+    width: 500px;
+    max-width: 400%;
+    border-radius: 10px;
+}
+
+/* Sections */
+section {
+    padding: 50px 10%;
+}
+
+.project-tech {
+    margin-top: 8px;
+}
+
+.project-tech span {
+    display: inline-block;          /* Make them behave like small blocks */
+    background: #e8f0fe;            /* Light blue background */
+    color: #1a73e8;                 /* Blue text */
+    padding: 6px 12px;              /* Space inside badge */
+    margin: 4px;                    /* Space between badges */
+    border-radius: 20px;            /* Rounded edges */
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.project-tech span:hover {
+    background: #1a73e8;            /* Hover color */
+    color: white;                   /* Hover text color */
+}
+
+
+h2 {
+    color: #6C63FF;
+    margin-bottom: 15px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* Skills */
+.skill ul {
+    margin-top: 8px;
+}
+
+.skill li {
+    display: inline-block;          /* Make them behave like small blocks */
+    background: #e8f0fe;            /* Light blue background */
+    color: #1a73e8;                 /* Blue text */
+    padding: 6px 12px;              /* Space inside badge */
+    margin: 4px;                    /* Space between badges */
+    border-radius: 20px;            /* Rounded edges */
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.skill li:hover {
+    background: #1a73e8;            /* Hover color */
+    color: white;                   /* Hover text color */
+}
+
+
+/* Footer */
+footer {
+    background: #f5f5f5;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    color: #666;
+}
